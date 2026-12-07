@@ -1,0 +1,123 @@
+{
+  "state": "recovered",
+  "incidents": [
+    {
+      "event": "window",
+      "day": 113,
+      "from": "shadow",
+      "to": "canary",
+      "decision": "shadow_checked_start_canary",
+      "shadow": true,
+      "stable": {
+        "n": 120,
+        "errors": 0,
+        "error_rate": 0.0,
+        "contract_missing": 0,
+        "degraded": 0,
+        "p95_ms": 0.19027499365620315
+      },
+      "candidate": {
+        "n": 120,
+        "errors": 0,
+        "error_rate": 0.0,
+        "contract_missing": 0,
+        "degraded": 0,
+        "p95_ms": 0.028429983649402857
+      },
+      "thresholds": {
+        "canary_share": 0.2,
+        "min_requests": 15,
+        "consecutive": 2,
+        "error_limit": 0.01,
+        "p95_ms": 100,
+        "distance_shift_km": 150
+      },
+      "streaks": {
+        "technical_errors": 0,
+        "latency": 0
+      },
+      "active_bundle": "eta-v1"
+    },
+    {
+      "event": "window",
+      "day": 117,
+      "from": "canary",
+      "to": "rolled_back",
+      "decision": "rollback_technical_errors",
+      "shadow": false,
+      "stable": {
+        "n": 97,
+        "errors": 0,
+        "error_rate": 0.0,
+        "contract_missing": 0,
+        "degraded": 0,
+        "p95_ms": 0.19678003154695028
+      },
+      "candidate": {
+        "n": 23,
+        "errors": 23,
+        "error_rate": 1.0,
+        "contract_missing": 23,
+        "degraded": 23,
+        "p95_ms": 0.0143999932333827
+      },
+      "thresholds": {
+        "canary_share": 0.2,
+        "min_requests": 15,
+        "consecutive": 2,
+        "error_limit": 0.01,
+        "p95_ms": 100,
+        "distance_shift_km": 150
+      },
+      "streaks": {
+        "technical_errors": 2,
+        "latency": 0
+      },
+      "active_bundle": "eta-v1"
+    },
+    {
+      "event": "window",
+      "day": 118,
+      "from": "rolled_back",
+      "to": "recovered",
+      "decision": "verify_stable_after_rollback",
+      "shadow": false,
+      "stable": {
+        "n": 120,
+        "errors": 0,
+        "error_rate": 0.0,
+        "contract_missing": 0,
+        "degraded": 0,
+        "p95_ms": 0.1816899835830554
+      },
+      "candidate": {
+        "n": 0,
+        "errors": 0,
+        "error_rate": null,
+        "contract_missing": 0,
+        "degraded": 0,
+        "p95_ms": null
+      },
+      "thresholds": {
+        "canary_share": 0.2,
+        "min_requests": 15,
+        "consecutive": 2,
+        "error_limit": 0.01,
+        "p95_ms": 100,
+        "distance_shift_km": 150
+      },
+      "streaks": {
+        "technical_errors": 2,
+        "latency": 0
+      },
+      "active_bundle": "eta-v1"
+    },
+    {
+      "event": "distance_mix_shift",
+      "day": 123,
+      "n": 120,
+      "mean_delta_km": 320.5170662146328,
+      "action": "validate_input_and_wait_for_labels"
+    }
+  ]
+}

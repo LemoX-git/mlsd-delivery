@@ -1,0 +1,15 @@
+{
+  "version": "eta-v1",
+  "schema": "delivery-input-v1",
+  "features": [
+    "distance_km",
+    "warehouse_load",
+    "rain"
+  ],
+  "data_version": "ea0fc844de91d2d257a27b531a663c01af5bf7e17c504bf0e19638ad3d980c57",
+  "code_version": "f358e9f3d7c70481121a8061462fb2f9d60abccfbb0c5390681d1d1018ffeeed",
+  "runtime": "sklearn",
+  "radius_h": 4.820253479336259,
+  "sha256": "2ef6d3018d155c7e2c02baaa1170108baff493370fc109f4812c1d8a8444f593",
+  "fallback": "high_load_rain_estimate"
+}

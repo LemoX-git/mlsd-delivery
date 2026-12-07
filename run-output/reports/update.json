@@ -1,0 +1,136 @@
+{
+  "new_period": {
+    "start_day": 113,
+    "end_day_exclusive": 134,
+    "label_cutoff_day": 134,
+    "total": 2520,
+    "ready": 1560,
+    "excluded_immature": 960
+  },
+  "gate_period": {
+    "start_day": 134,
+    "end_day_exclusive": 148,
+    "label_cutoff_day": 155,
+    "total": 1680,
+    "ready": 1560,
+    "excluded_immature": 120
+  },
+  "new_train": 1320,
+  "new_calibration": 240,
+  "evaluation": {
+    "incumbent": {
+      "all": {
+        "n": 1560,
+        "mae_h": 2.398859569819474,
+        "under_n": 799,
+        "under_rate": 0.5121794871794871,
+        "under_mean_all_h": 1.2454048765673837,
+        "under_mean_when_under_h": 2.4315789830351924,
+        "coverage": 0.8916666666666667,
+        "interval_mean_width_h": 9.640506958672518
+      },
+      "long_routes": {
+        "n": 1112,
+        "mae_h": 2.3576676158288774,
+        "under_n": 580,
+        "under_rate": 0.5215827338129496,
+        "under_mean_all_h": 1.2459911614202464,
+        "under_mean_when_under_h": 2.388865812929852,
+        "coverage": 0.8929856115107914,
+        "interval_mean_width_h": 9.640506958672518
+      },
+      "rain": {
+        "n": 778,
+        "mae_h": 2.4692285534247387,
+        "under_n": 396,
+        "under_rate": 0.5089974293059126,
+        "under_mean_all_h": 1.2767341841511204,
+        "under_mean_when_under_h": 2.5083313011857866,
+        "coverage": 0.8766066838046273,
+        "interval_mean_width_h": 9.640506958672518
+      },
+      "high_load": {
+        "n": 318,
+        "mae_h": 2.47220741936603,
+        "under_n": 164,
+        "under_rate": 0.5157232704402516,
+        "under_mean_all_h": 1.303430361027123,
+        "under_mean_when_under_h": 2.5273832610160065,
+        "coverage": 0.8616352201257862,
+        "interval_mean_width_h": 9.640506958672518
+      }
+    },
+    "candidate": {
+      "all": {
+        "n": 1560,
+        "mae_h": 2.3986212397713986,
+        "under_n": 795,
+        "under_rate": 0.5096153846153846,
+        "under_mean_all_h": 1.2384688269329596,
+        "under_mean_when_under_h": 2.430202981151468,
+        "coverage": 0.8775641025641026,
+        "interval_mean_width_h": 9.406335065397343
+      },
+      "long_routes": {
+        "n": 1112,
+        "mae_h": 2.357237293827711,
+        "under_n": 578,
+        "under_rate": 0.5197841726618705,
+        "under_mean_all_h": 1.2387031427098558,
+        "under_mean_when_under_h": 2.383110544452179,
+        "coverage": 0.8812949640287769,
+        "interval_mean_width_h": 9.406335065397343
+      },
+      "rain": {
+        "n": 778,
+        "mae_h": 2.469011779353491,
+        "under_n": 394,
+        "under_rate": 0.506426735218509,
+        "under_mean_all_h": 1.270307887222183,
+        "under_mean_when_under_h": 2.5083744575097926,
+        "coverage": 0.8624678663239075,
+        "interval_mean_width_h": 9.406335065397343
+      },
+      "high_load": {
+        "n": 318,
+        "mae_h": 2.471908881981087,
+        "under_n": 161,
+        "under_rate": 0.5062893081761006,
+        "under_mean_all_h": 1.292232827404955,
+        "under_mean_when_under_h": 2.552360491396122,
+        "coverage": 0.8522012578616353,
+        "interval_mean_width_h": 9.406335065397343
+      }
+    }
+  },
+  "service": {
+    "median_ms": 16.11809997120872,
+    "p95_ms": 17.83211001311429,
+    "offered_rps": 20.0,
+    "successful_rps": 20.0,
+    "duration_s": 3.0
+  },
+  "checks": {
+    "mae": true,
+    "slices": true,
+    "underestimate": true,
+    "coverage": true,
+    "width": true,
+    "service_p95": true,
+    "service_throughput": true,
+    "service_errors": true,
+    "compatible_schema": true
+  },
+  "rules": {
+    "cutoff_day": 134,
+    "gate_end_day": 148,
+    "mae_tolerance_h": 0.05,
+    "slice_tolerance_h": 0.2,
+    "under_tolerance_h": 0.1,
+    "minimum_coverage": 0.87,
+    "maximum_width_h": 12
+  },
+  "decision": "admit",
+  "candidate": "eta-v3",
+  "active_after_update": "eta-v3"
+}

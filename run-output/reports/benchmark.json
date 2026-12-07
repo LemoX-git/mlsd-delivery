@@ -1,0 +1,88 @@
+{
+  "config": {
+    "requests_per_s": 20,
+    "requests_per_repeat": 60,
+    "repeats": 3,
+    "warmup": 20
+  },
+  "process_rss_bytes": 160440320,
+  "variants": {
+    "before": {
+      "http": {
+        "median_ms": 15.33974998164922,
+        "p95_ms": 17.342950016609393
+      },
+      "from_schedule": {
+        "median_ms": 15.873399970587343,
+        "p95_ms": 17.71528501121793
+      },
+      "model": {
+        "median_ms": 0.10624999413266778,
+        "p95_ms": 0.15572496631648391
+      },
+      "model_python_peak_bytes": 9951,
+      "bundle_bytes": 1466,
+      "errors": 0,
+      "n": 180,
+      "trials": [
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        },
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        },
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        }
+      ]
+    },
+    "after": {
+      "http": {
+        "median_ms": 14.7502500039991,
+        "p95_ms": 16.978074982762333
+      },
+      "from_schedule": {
+        "median_ms": 15.307499968912452,
+        "p95_ms": 17.419309986871664
+      },
+      "model": {
+        "median_ms": 0.0006499758455902338,
+        "p95_ms": 0.000700005330145359
+      },
+      "model_python_peak_bytes": 600,
+      "bundle_bytes": 388,
+      "errors": 0,
+      "n": 180,
+      "trials": [
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        },
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        },
+        {
+          "offered_rps": 20.0,
+          "successful_rps": 20.0,
+          "duration_s": 3.0
+        }
+      ]
+    }
+  },
+  "parity": {
+    "n": 1560,
+    "max_absolute_difference_h": 1.4210854715202004e-14,
+    "mae_before_h": 2.3885110028833236,
+    "mae_after_h": 2.3885110028833236
+  },
+  "canary_allowed": true
+}

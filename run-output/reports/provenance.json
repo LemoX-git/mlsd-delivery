@@ -1,0 +1,36 @@
+{
+  "seed": 2026,
+  "quick": false,
+  "epoch_utc": "2026-01-01T00:00:00+00:00",
+  "python": "3.13.15",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "hardware": "11th Gen Intel(R) Core(TM) i5-11600 @ 2.80GHz",
+  "native_threads": 1,
+  "versions": {
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "scikit-learn": "1.7.2",
+    "threadpoolctl": "3.6.0",
+    "joblib": "1.5.2",
+    "psutil": "7.1.1"
+  },
+  "sha256_data": {
+    "feature_events.jsonl": "0d1439b27df24cb04105d4df31a1d1430ff9720e2629314a5be7f12990852080",
+    "labels.jsonl": "b8d91067acd8a17d2df37b5ce37cdcab9b563cf749bc8a292b73ff32b469dd72",
+    "orders.jsonl": "5eaede749a827b9f34328a9514d47eabbbef3cfb51a612eddacac4fd617c69a6"
+  },
+  "sha256_code": {
+    "run.py": "d5e0f98b04bce4617c5316a7586bf238da358e882a61bc03fb9c45e6bbe71b24",
+    "config.json": "a76be5642ffd6f5643753357524649ac157e0f32396a7e499853d5641270abce",
+    "requirements.txt": "2ec157ccaa7f67c70a85830c10aac0e3f3553d303c2f9725972dfaf12f6d7d76",
+    "src/benchmark.py": "89e97b4d56c2f94dfe96144cf99f71013c2aab186e652bd42232cf9e317b2570",
+    "src/data.py": "631dbc0a2e3185d8a880515f6d89c09efd9f22ff60d8daa19b68f0fb83a90f15",
+    "src/features.py": "50017cf4adce66eab52c56d802f33d556be55329c1efbc0c39ff6d3f1d6180e2",
+    "src/replay.py": "0fa4f6544bbe22e19dead36aa4a46ebcd11292e726c2bfacf45eb1e66bcd1e0b",
+    "src/service.py": "affabc392e0621e04b7dc27e798adfd2e8ded6fe0415b8495e61ecd0ed425a1d",
+    "src/tables.py": "a4d9e401e79db5db37d92b48a8eddcc11154d058374a2eb20a1bb13b68b24299",
+    "src/train.py": "3ca788dee509d7d2354feefd6f61fce4311092ae411129712d12f89ceb2b8103"
+  },
+  "data_version": "ea0fc844de91d2d257a27b531a663c01af5bf7e17c504bf0e19638ad3d980c57",
+  "code_version": "f358e9f3d7c70481121a8061462fb2f9d60abccfbb0c5390681d1d1018ffeeed"
+}

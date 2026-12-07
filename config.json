@@ -1,0 +1,17 @@
+{
+  "seed": 2026,
+  "epoch_utc": "2026-01-01T00:00:00+00:00",
+  "orders_per_day": 120,
+  "periods": {"train": [0, 56], "select": [56, 74], "calibrate": [74, 92], "test": [92, 113], "replay": [113, 155]},
+  "normal": {"distance_km": [0, 1000], "warehouse_load": [0, 1], "rain_probability": 0.25},
+  "shift": {"day": 123, "distance_km": [650, 1000], "rain_probability": 0.5},
+  "target": {"intercept_h": 12, "km_coefficient": 0.04, "load_coefficient": 18, "rain_h": 6, "noise_sd_h": 3, "clip_h": [1, 168]},
+  "label_buffer_h": 169,
+  "selection_margin_h": 0.05,
+  "slices": {"long_km": 750, "high_load": 0.8},
+  "interval_level": 0.9,
+  "bootstrap_repeats": 1000,
+  "load": {"requests_per_s": 20, "requests_per_repeat": 60, "repeats": 3, "warmup": 20},
+  "release": {"canary_share": 0.2, "min_requests": 15, "consecutive": 2, "error_limit": 0.01, "p95_ms": 100, "distance_shift_km": 150},
+  "update": {"cutoff_day": 134, "gate_end_day": 148, "mae_tolerance_h": 0.05, "slice_tolerance_h": 0.2, "under_tolerance_h": 0.1, "minimum_coverage": 0.87, "maximum_width_h": 12}
+}
